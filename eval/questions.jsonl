@@ -1,0 +1,40 @@
+{"qid": "en01", "slice": "en", "query": "when is the CSE 4115 midterm", "relevant": ["IIT-2026-117"], "user_role": "student"}
+{"qid": "bn02", "slice": "bn", "query": "CSE 4115 মিডটার্ম পরীক্ষা কবে", "relevant": ["IIT-2026-117"], "user_role": "student"}
+{"qid": "banglish03", "slice": "banglish", "query": "CSE 4115 midterm porikkha kobe", "relevant": ["IIT-2026-117"], "user_role": "student"}
+{"qid": "en04", "slice": "en", "query": "oscilloscope return deadline", "relevant": ["IIT-2026-201"], "user_role": "student"}
+{"qid": "bn05", "slice": "bn", "query": "অসিলোস্কোপ কবে ফেরত দিতে হবে", "relevant": ["IIT-2026-201"], "user_role": "student"}
+{"qid": "banglish06", "slice": "banglish", "query": "osiloskop kobe ferot dite hobe", "relevant": ["IIT-2026-201"], "user_role": "student"}
+{"qid": "en07", "slice": "en", "query": "fine for returning library books late", "relevant": ["IIT-2026-098"], "user_role": "student"}
+{"qid": "bn08", "slice": "bn", "query": "লাইব্রেরির বই দেরিতে ফেরত দিলে জরিমানা কত", "relevant": ["IIT-2026-098"], "user_role": "student"}
+{"qid": "banglish09", "slice": "banglish", "query": "library boi deri te ferot dile jorimana koto", "relevant": ["IIT-2026-098"], "user_role": "student"}
+{"qid": "en10", "slice": "en", "query": "new university bus timetable", "relevant": ["IIT-2026-103"], "user_role": "student"}
+{"qid": "bn11", "slice": "bn", "query": "বিশ্ববিদ্যালয় বাস কখন ছাড়বে", "relevant": ["IIT-2026-103"], "user_role": "student"}
+{"qid": "banglish12", "slice": "banglish", "query": "university bus kokhon charbe", "relevant": ["IIT-2026-103"], "user_role": "student"}
+{"qid": "en13", "slice": "en", "query": "how to renew my student ID card", "relevant": ["IIT-2026-107"], "user_role": "student"}
+{"qid": "bn14", "slice": "bn", "query": "পরিচয়পত্র নবায়ন করব কীভাবে", "relevant": ["IIT-2026-107"], "user_role": "student"}
+{"qid": "banglish15", "slice": "banglish", "query": "porichoypotro nobayon korbo kivabe", "relevant": ["IIT-2026-107"], "user_role": "student"}
+{"qid": "en16", "slice": "en", "query": "apply for a seat in the residential hall", "relevant": ["IIT-2026-105"], "user_role": "student"}
+{"qid": "bn17", "slice": "bn", "query": "হলে সিটের জন্য আবেদন করার শেষ তারিখ", "relevant": ["IIT-2026-105"], "user_role": "student"}
+{"qid": "banglish18", "slice": "banglish", "query": "hall e seat er jonno abedon korar shesh tarikh", "relevant": ["IIT-2026-105"], "user_role": "student"}
+{"qid": "en19", "slice": "en", "query": "when is the winter vacation", "relevant": ["IIT-2026-122"], "user_role": "student"}
+{"qid": "bn20", "slice": "bn", "query": "শীতকালীন ছুটি কবে থেকে", "relevant": ["IIT-2026-122"], "user_role": "student"}
+{"qid": "banglish21", "slice": "banglish", "query": "shitkalin chuti kobe theke", "relevant": ["IIT-2026-122"], "user_role": "student"}
+{"qid": "en22", "slice": "en", "query": "course registration for winter semester 2027", "relevant": ["IIT-2026-115"], "user_role": "student"}
+{"qid": "bn23", "slice": "bn", "query": "শীতকালীন সেমিস্টারের কোর্স নিবন্ধন কবে", "relevant": ["IIT-2026-115"], "user_role": "student"}
+{"qid": "banglish24", "slice": "banglish", "query": "winter semester er course registration kobe", "relevant": ["IIT-2026-115"], "user_role": "student"}
+{"qid": "en25", "slice": "en", "query": "are phones allowed in the exam hall", "relevant": ["IIT-2026-093"], "user_role": "student"}
+{"qid": "bn26", "slice": "bn", "query": "পরীক্ষার হলে মোবাইল নেওয়া যাবে", "relevant": ["IIT-2026-093"], "user_role": "student"}
+{"qid": "banglish27", "slice": "banglish", "query": "porikkhar hall e mobile neoa jabe", "relevant": ["IIT-2026-093"], "user_role": "student"}
+{"qid": "en28", "slice": "en", "query": "last date to submit final grades", "relevant": ["IIT-2026-127"], "user_role": "faculty"}
+{"qid": "bn29", "slice": "bn", "query": "গ্রেড জমা দেওয়ার শেষ তারিখ", "relevant": ["IIT-2026-127"], "user_role": "faculty"}
+{"qid": "banglish30", "slice": "banglish", "query": "grade joma dewar shesh tarikh", "relevant": ["IIT-2026-127"], "user_role": "faculty"}
+{"qid": "en31", "slice": "en", "query": "question paper submission deadline", "relevant": ["IIT-2026-140"], "user_role": "faculty"}
+{"qid": "bn32", "slice": "bn", "query": "প্রশ্নপত্র জমা দেওয়ার শেষ সময়", "relevant": ["IIT-2026-140"], "user_role": "faculty"}
+{"qid": "banglish33", "slice": "banglish", "query": "proshno potro joma deyar shesh somoy", "relevant": ["IIT-2026-140"], "user_role": "faculty"}
+{"qid": "en34", "slice": "en", "query": "Arduino kit return date", "relevant": ["IIT-2026-209"], "user_role": "student"}
+{"qid": "bn35", "slice": "bn", "query": "আরডুইনো কিট কবে ফেরত দিতে হবে", "relevant": ["IIT-2026-209"], "user_role": "student"}
+{"qid": "banglish36", "slice": "banglish", "query": "arduino kit kobe ferot dite hobe", "relevant": ["IIT-2026-209"], "user_role": "student"}
+{"qid": "none37", "slice": "none", "query": "swimming pool membership", "relevant": [], "user_role": "student"}
+{"qid": "none38", "slice": "none", "query": "হেলিকপ্টার ভাড়া", "relevant": [], "user_role": "student"}
+{"qid": "none39", "slice": "none", "query": "cryptocurrency mining rules", "relevant": [], "user_role": "student"}
+{"qid": "none40", "slice": "none", "query": "biman ticket booking", "relevant": [], "user_role": "student"}

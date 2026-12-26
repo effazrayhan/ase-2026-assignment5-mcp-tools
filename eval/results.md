@@ -1,0 +1,30 @@
+| retriever | tokenizer | chunks | word list | hit@1 /36 | hit@3 /36 | hit@5 /36 | en@3 /12 | bn@3 /12 | banglish@3 /12 | no-answer /4 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| dense | - | heading | yes | 28 | 29 | 29 | 11 | 10 | 8 | 0 |
+| dense | - | heading | no | 26 | 28 | 28 | 11 | 10 | 7 | 0 |
+| dense | - | whole | yes | 27 | 27 | 27 | 11 | 9 | 7 | 0 |
+| dense | - | whole | no | 25 | 26 | 26 | 11 | 9 | 6 | 0 |
+| hybrid | words | heading | yes | 19 | 24 | 24 | 7 | 10 | 7 | 0 |
+| bm25 | ngrams | whole | yes | 22 | 23 | 23 | 6 | 10 | 7 | 0 |
+| hybrid | words | whole | yes | 20 | 23 | 24 | 7 | 9 | 7 | 0 |
+| hybrid | stem | whole | yes | 20 | 23 | 23 | 7 | 9 | 7 | 0 |
+| hybrid | stem | heading | yes | 19 | 23 | 23 | 7 | 9 | 7 | 0 |
+| hybrid | ngrams | heading | yes | 20 | 22 | 23 | 6 | 10 | 6 | 0 |
+| hybrid | words | heading | no | 17 | 22 | 22 | 7 | 9 | 6 | 0 |
+| hybrid | stem | heading | no | 17 | 22 | 22 | 7 | 9 | 6 | 0 |
+| hybrid | ngrams | whole | yes | 21 | 21 | 22 | 6 | 9 | 6 | 0 |
+| bm25 | ngrams | heading | yes | 20 | 21 | 22 | 5 | 9 | 7 | 0 |
+| bm25 | words | whole | yes | 20 | 21 | 21 | 6 | 9 | 6 | 4 |
+| bm25 | stem | whole | yes | 20 | 21 | 21 | 6 | 9 | 6 | 4 |
+| hybrid | words | whole | no | 18 | 21 | 21 | 7 | 9 | 5 | 0 |
+| hybrid | stem | whole | no | 18 | 21 | 21 | 7 | 9 | 5 | 0 |
+| bm25 | words | heading | yes | 19 | 20 | 21 | 5 | 9 | 6 | 4 |
+| bm25 | stem | heading | yes | 19 | 20 | 20 | 5 | 9 | 6 | 4 |
+| hybrid | ngrams | whole | no | 18 | 19 | 19 | 6 | 9 | 4 | 0 |
+| hybrid | ngrams | heading | no | 18 | 19 | 19 | 6 | 9 | 4 | 0 |
+| bm25 | ngrams | whole | no | 17 | 18 | 18 | 6 | 8 | 4 | 0 |
+| bm25 | words | whole | no | 17 | 17 | 18 | 6 | 8 | 3 | 4 |
+| bm25 | ngrams | heading | no | 17 | 17 | 18 | 5 | 8 | 4 | 0 |
+| bm25 | stem | whole | no | 17 | 17 | 17 | 6 | 8 | 3 | 4 |
+| bm25 | words | heading | no | 16 | 16 | 17 | 5 | 8 | 3 | 4 |
+| bm25 | stem | heading | no | 16 | 16 | 17 | 5 | 8 | 3 | 4 |
