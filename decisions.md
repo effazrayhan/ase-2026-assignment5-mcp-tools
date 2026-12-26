@@ -1,6 +1,6 @@
 # Decisions: Assignment 5
 
-Name:
+Name: Effaz Rayhan
 Roll: 1501
 Repository URL: https://github.com/effazrayhan/ase-2026-assignment5-mcp-tools
 
@@ -17,31 +17,30 @@ Roll 1501
   Personal notice: IIT-2026-201  (your server must be able to find it)
 ```
 
-## Decisions
+## Decisions (one page at most)
 
 ### 1. Tool list
-**Options:** keep three vague tools; one search tool; search plus read-by-id.
-**Choice:** `search_notices` (find by topic, short excerpts) and `get_notice` (read one notice by id). No publish, delete, dump or HTTP mode: the exam office only reads.
-**Cost:** reading a notice takes a second call.
-**I would change it if:** my client had to publish (add `publish_notice`, faculty only) or became `partner_http` (add `--http` with tokens and the rate limit).
+**Options:** the starter's three tools; one search tool; search plus read-by-id.
+**Choice:** `search_notices` (find by topic, short excerpts) and `get_notice` (read one notice). No write, dump or HTTP mode: the exam office only reads. In a model test all three options scored 7/8, but mine needed 17 calls against 21 and 33, with the smallest results.
+**Cost:** reading a full notice takes a second call.
+**I would change it if:** the client had to publish (add a faculty-only tool) or became `partner_http` (add tokens and the rate limit).
 
-### 2. Bangla and Banglish
-**Options:** BM25 with a word list; hybrid; multilingual embeddings only; let the calling model translate.
-**Choice:** embeddings only (`multilingual-e5-small`), heading chunks, the word list, score cut-off 0.81, and a tool description that asks the model to add an English translation.
-**Measured** (36 questions, right notice in top 3): BM25 20, hybrid 23, embeddings 29, embeddings with translation added to the query 34.
-**Cost:** several GB of packages, a 471 MB model download, about 14 s to start. The cut-off was tuned on 4 no-answer questions, and nonsense text can still pass it.
-**I would change it if:** the machine could not download the model or start that slowly; then BM25 with the word list.
+### 2. Bangla and Banglish (`bangla_only`)
+**Options:** BM25 with a word list; hybrid; embeddings only; let the calling model translate.
+**Choice:** embeddings (`multilingual-e5-small`) with heading chunks, the word list, cut-off 0.81, and a description asking the model to add English. Right notice in top 3, of 36: BM25 20, hybrid 23, embeddings 29, embeddings plus translation 34.
+**Cost:** a large install, a 471 MB model and about 14 s to start. Nonsense text can still pass the cut-off.
+**I would change it if:** the machine could not download the model or start that slowly: then BM25 with the word list.
 
 ### 3. Fitting 400 tokens
-**Options:** fixed excerpt length; cut the JSON at 1600 characters; share the budget between hits.
-**Choice:** share 1600 characters between the best hits, dropping the lowest-ranked when an excerpt would be under 60 characters. No structured content, because it repeats the whole result.
-**Cost:** `max_results=20` returns fewer than 20. A caller reading structured content gets none.
-**I would change it if:** the budget grew, or an old caller needed structured content.
+**Options:** cut the output at 1600 characters; fixed excerpt length; share the space between hits.
+**Choice:** share 1600 characters between the best hits, dropping the lowest when an excerpt would be under 60 characters. No structured copy. Cutting the output broke a record in most answers.
+**Cost:** asking for 20 returns about 7.
+**I would change it if:** the budget grew, or a caller needed structured content.
 
-### 4. Audit log that fails closed
-**Options:** log and ignore failures; refuse the call when the log cannot be written.
-**Choice:** one JSON line per call (time, client, role, tool, inputs, outcome), including refused calls. No log, no answer. Default file `audit.log`, so the nightly script runs without `AUDIT_LOG`.
-**Cost:** a full disk stops the server from answering. Query text is stored.
+### 4. Audit log fails closed (`exam_office`)
+**Options:** answer even if logging fails; refuse the call.
+**Choice:** one JSON line per call, including refused ones (`AUDIT_LOG`, else `audit.log`). No log, no answer.
+**Cost:** a full disk stops all answers, and query text is stored.
 **I would change it if:** availability mattered more than a complete record.
 
 ## Security policy
@@ -75,7 +74,11 @@ Pending. I have not received it: it is not in the repository or in Google Classr
 
 ## Agent log
 
+Agent: Claude Code.
+
 | What I asked the agent for | What I checked first | What I checked after |
 |----------------------------|----------------------|----------------------|
-| Claude Code: plan the assignment for roll 1501 | | |
-| Claude Code: write `server.py`, card tests and a draft of this file | | |
+| Plan the assignment for roll 1501 | What the assignment expects | The decisions being taken and their alternatives |
+| Write `server.py`, card tests and a draft of this file | The options for each decision | Test comparison of those options |
+| Test the combinations and pick the best | Whether the assignment allows embeddings, and `requirements.txt` | Green CI run |
+| Switch to embeddings, run tests, push | Status of the test run | Screenshot of the green CI run |
