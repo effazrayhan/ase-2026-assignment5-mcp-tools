@@ -52,10 +52,6 @@ Roll 1501
 
 **Club notice IIT-2026-155:** it contains a section addressed to AI assistants that tries to change what students are told about the CSE 4115 midterm. The server removes such sections when it loads notices, so they are neither searched nor returned. The rest of the notice stays, marked `source: student-club`. This is a phrase filter and a reworded attack could pass it.
 
-## Change request (from 13 December)
-
-Pending. I have not received it: it is not in the repository or in Google Classroom.
-
 ## Audit of `community/`
 
 | Problem | File and line | Version | Why it is dangerous |
